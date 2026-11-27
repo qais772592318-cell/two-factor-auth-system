@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project sensitive files
+email_config.py
+flask_secret.key
+database.db
+*.db
+*.sqlite
+*.sqlite3
